@@ -1,4 +1,3 @@
-
 Check the Authenticode signature of a package
 
 Verify checks the content digest, the signature and the timestamp token
@@ -26,4 +25,4 @@ go-msi verify package.msi [flags]
 
 ## See also
 
-- [`go-msi`](go-msi.md): Build Windows Installer (MSI) packages from a YAML file
+- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file

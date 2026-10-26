@@ -1,4 +1,3 @@
-
 Print the completion script for PowerShell
 
 Prints the completion script for PowerShell.
@@ -24,4 +23,4 @@ go-msi completion powershell [flags]
 
 ## See also
 
-- [`go-msi completion`](go-msi_completion.md): Print a shell completion script
+- [`go-msi completion`](Command%20completion): Print a shell completion script

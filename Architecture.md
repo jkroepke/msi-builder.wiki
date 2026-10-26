@@ -1,12 +1,11 @@
-
-go-msi turns one YAML file ([`yaml-schema.md`](yaml-schema.md)) into an
+go-msi turns one YAML file ([`yaml-schema.md`](YAML%20Schema)) into an
 `.msi` package. It only builds packages and reads them back (`inspect`, the
 self-check): it never installs or executes one. Only its tests do: the
 Windows tests without `-short` (elevated). Everything is pure Go with no cgo
 and builds and runs on Linux, macOS and Windows.
 
-The rules come from [`docs/spec/MSISPEC.md`](../spec/MSISPEC.md) and the
-Windows results in [`docs/spec/MSISPEC-RESULTS.md`](../spec/MSISPEC-RESULTS.md).
+The rules come from [`docs/spec/MSISPEC.md`](MSI%20Specification) and the
+Windows results in [`docs/spec/MSISPEC-RESULTS.md`](Windows%20Test%20Results).
 Section numbers below refer to the specification. WiX and Wine source code is
 never consulted (both are LGPL).
 
@@ -257,7 +256,7 @@ Pipeline, each step a file of its own:
    `Language`, `MsiFileHash` (zeros for an empty file, RUN-12), size and
    attributes. Missing files and unversioned PE files are errors. A relative
    source is opened from `File.FS`, else `Config.FS`, else `Config.BaseDir`
-   ([Go API](../go-api.md)); `Config.AddTree` fills in a folder tree before
+   ([Go API](Go%20API)); `Config.AddTree` fills in a folder tree before
    the build.
 2. **Identities**: GUIDs normalized; `productCode: auto` from UUIDv5 over the
    upgrade code, platform, version and a digest of every input (payload
@@ -319,7 +318,7 @@ through `schema`, ICE18/19/21, ICE04/71, ICE27/63/77, ICE80, ICE87, ICE105).
 
 The commands are built with `spf13/cobra` (POSIX flags, shell completion).
 Help goes to stdout, errors to stderr; the exit code is 0 on success, 1 when
-the command failed and 2 for a usage error. [`docs/cli`](../cli/go-msi.md) is
+the command failed and 2 for a usage error. [`docs/cli`](Command%20Line) is
 generated from the command tree.
 
 ### 1.11 Internal helpers

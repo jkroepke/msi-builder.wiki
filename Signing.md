@@ -1,8 +1,7 @@
-
 go-msi signs packages with Authenticode without `signtool`, cgo or the Windows
-SDK. The format is described in [MSISPEC §12](spec/MSISPEC.md#12-digital-signatures),
+SDK. The format is described in [MSISPEC §12](MSI%20Specification#12-digital-signatures),
 and the Windows results are SIG-01 to SIG-06 in
-[MSISPEC-RESULTS](spec/MSISPEC-RESULTS.md).
+[MSISPEC-RESULTS](Windows%20Test%20Results).
 
 ## Command line
 
@@ -49,7 +48,7 @@ go-msi does not write sub-storages. `go-msi verify` reads them.
 
 ## Go API
 
-The [`sign`](../pkg/sign) package takes any `crypto.Signer`, so keys in an
+The [`sign`](https://github.com/jkroepke/go-msi/tree/main/pkg/sign) package takes any `crypto.Signer`, so keys in an
 HSM or a cloud KMS work without exporting them:
 
 ```go

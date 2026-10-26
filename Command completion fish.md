@@ -1,4 +1,3 @@
-
 Print the completion script for fish
 
 Prints the completion script for fish.
@@ -26,4 +25,4 @@ go-msi completion fish [flags]
 
 ## See also
 
-- [`go-msi completion`](go-msi_completion.md): Print a shell completion script
+- [`go-msi completion`](Command%20completion): Print a shell completion script

@@ -1,4 +1,3 @@
-
 Add an Authenticode signature to a package
 
 Sign adds an Authenticode signature to a package, replacing an existing
@@ -37,4 +36,4 @@ go-msi sign [flags] package.msi
 
 ## See also
 
-- [`go-msi`](go-msi.md): Build Windows Installer (MSI) packages from a YAML file
+- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file

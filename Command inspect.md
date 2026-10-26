@@ -1,4 +1,3 @@
-
 Print the tables, streams and summary of a package
 
 Inspect prints the code page, the summary information, the streams and
@@ -28,4 +27,4 @@ go-msi inspect [flags] package.msi
 
 ## See also
 
-- [`go-msi`](go-msi.md): Build Windows Installer (MSI) packages from a YAML file
+- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file

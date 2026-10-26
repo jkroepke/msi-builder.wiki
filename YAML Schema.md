@@ -1,4 +1,3 @@
-
 This document defines the input format of go-msi: one YAML file that describes
 an MSI package. The `config` package implements it (types, loading, defaults
 and validation). The MSI writer builds on that package and never reads YAML
@@ -7,10 +6,10 @@ itself.
 The design is driven by two sources:
 
 - the requirements for a generic builder, with windows_exporter as the
-  reference package ([`examples/windows_exporter/msi.yaml`](../../examples/windows_exporter/msi.yaml)
+  reference package ([`examples/windows_exporter/msi.yaml`](https://github.com/jkroepke/go-msi/blob/main/examples/windows_exporter/msi.yaml)
   is the first acceptance test), and
-- the Windows Installer specification in [`docs/spec/MSISPEC.md`](../spec/MSISPEC.md)
-  and its Windows test results in [`docs/spec/MSISPEC-RESULTS.md`](../spec/MSISPEC-RESULTS.md).
+- the Windows Installer specification in [`docs/spec/MSISPEC.md`](MSI%20Specification)
+  and its Windows test results in [`docs/spec/MSISPEC-RESULTS.md`](Windows%20Test%20Results).
 
 The Windows runs (57 cases on Windows Server 2025, `msi.dll` 5.0.26100.1742)
 contradicted eight claims of the specification and found several ways to
@@ -137,7 +136,7 @@ package:
 
 ### 3.2 Editor support
 
-[`pkg/config/schema.json`](../../pkg/config/schema.json) is a JSON Schema of this
+[`pkg/config/schema.json`](https://github.com/jkroepke/go-msi/blob/main/pkg/config/schema.json) is a JSON Schema of this
 format. Editors that use the YAML language server pick it up from a comment
 in the first line:
 
@@ -1103,9 +1102,9 @@ the generated tables, and the cabinet round trip.
 Multiple languages in one package, advertised installs and advertised
 shortcuts, script custom
 actions, and a top-level file harvester (Go callers have
-`config.Config.AddTree`, see [Go API](../go-api.md)). A future `schema: go-msi/v2` can add
+`config.Config.AddTree`, see [Go API](Go%20API)). A future `schema: go-msi/v2` can add
 them without changing the meaning of a v1 file.
 
 Patches, transforms, merge modules and bundles are out of scope for good
-(see [Out of scope](../../README.md#out-of-scope) and
-[architecture.md](architecture.md)).
+(see [Out of scope](https://github.com/jkroepke/go-msi/blob/main/README.md#out-of-scope) and
+[architecture.md](Architecture)).

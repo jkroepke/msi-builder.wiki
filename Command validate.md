@@ -1,4 +1,3 @@
-
 Check a YAML file without building a package
 
 Validate loads msi.yaml, checks it against the schema and runs the
@@ -28,4 +27,4 @@ go-msi validate [flags] msi.yaml
 
 ## See also
 
-- [`go-msi`](go-msi.md): Build Windows Installer (MSI) packages from a YAML file
+- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file

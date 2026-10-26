@@ -1,4 +1,3 @@
-
 Print the completion script for Bash
 
 Prints the completion script for Bash.
@@ -27,4 +26,4 @@ go-msi completion bash [flags]
 
 ## See also
 
-- [`go-msi completion`](go-msi_completion.md): Print a shell completion script
+- [`go-msi completion`](Command%20completion): Print a shell completion script

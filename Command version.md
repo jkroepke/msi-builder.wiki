@@ -1,4 +1,3 @@
-
 Print the version
 
 ## Usage
@@ -15,4 +14,4 @@ go-msi version [flags]
 
 ## See also
 
-- [`go-msi`](go-msi.md): Build Windows Installer (MSI) packages from a YAML file
+- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file

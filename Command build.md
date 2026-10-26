@@ -1,4 +1,3 @@
-
 Build a package from a YAML file
 
 Build writes the package that msi.yaml describes. Relative paths in the
@@ -45,4 +44,4 @@ go-msi build [flags] msi.yaml
 
 ## See also
 
-- [`go-msi`](go-msi.md): Build Windows Installer (MSI) packages from a YAML file
+- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file
