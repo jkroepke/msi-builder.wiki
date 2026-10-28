@@ -8,13 +8,13 @@ when the package is not signed or the signature does not match.
 ## Usage
 
 ```text
-go-msi verify package.msi [flags]
+msi-builder verify package.msi [flags]
 ```
 
 ## Examples
 
 ```text
-  go-msi verify hello.msi
+  msi-builder verify hello.msi
 ```
 
 ## Flags
@@ -25,4 +25,4 @@ go-msi verify package.msi [flags]
 
 ## See also
 
-- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file
+- [`msi-builder`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file

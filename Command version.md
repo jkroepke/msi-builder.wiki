@@ -3,7 +3,7 @@ Print the version
 ## Usage
 
 ```text
-go-msi version [flags]
+msi-builder version [flags]
 ```
 
 ## Flags
@@ -14,4 +14,4 @@ go-msi version [flags]
 
 ## See also
 
-- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file
+- [`msi-builder`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file

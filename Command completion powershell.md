@@ -4,14 +4,14 @@ Prints the completion script for PowerShell.
 
 Load it in the current session with:
 
-    go-msi completion powershell | Out-String | Invoke-Expression
+    msi-builder completion powershell | Out-String | Invoke-Expression
 
 and add that line to your PowerShell profile to load it in every session.
 
 ## Usage
 
 ```text
-go-msi completion powershell [flags]
+msi-builder completion powershell [flags]
 ```
 
 ## Flags
@@ -23,4 +23,4 @@ go-msi completion powershell [flags]
 
 ## See also
 
-- [`go-msi completion`](Command%20completion): Print a shell completion script
+- [`msi-builder completion`](Command%20completion): Print a shell completion script

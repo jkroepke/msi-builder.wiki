@@ -8,13 +8,13 @@ exit code is 1 when there is an error.
 ## Usage
 
 ```text
-go-msi validate [flags] msi.yaml
+msi-builder validate [flags] msi.yaml
 ```
 
 ## Examples
 
 ```text
-  go-msi validate --var VERSION=1.2.3 msi.yaml
+  msi-builder validate --var VERSION=1.2.3 msi.yaml
 ```
 
 ## Flags
@@ -27,4 +27,4 @@ go-msi validate [flags] msi.yaml
 
 ## See also
 
-- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file
+- [`msi-builder`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file

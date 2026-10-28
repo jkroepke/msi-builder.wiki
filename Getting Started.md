@@ -1,5 +1,5 @@
 This guide builds a first package: one executable that installs to
-`C:\Program Files\Hello`. You need go-msi on any operating system, see
+`C:\Program Files\Hello`. You need msi-builder on any operating system, see
 [Installation](Installation), and a Windows program to package, here
 `hello.exe`.
 
@@ -8,8 +8,8 @@ This guide builds a first package: one executable that installs to
 Save this file as `msi.yaml` next to `hello.exe`:
 
 ```yaml
-# yaml-language-server: $schema=https://raw.githubusercontent.com/jkroepke/go-msi/main/pkg/config/schema.json
-schema: go-msi/v1
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jkroepke/msi-builder/main/pkg/config/schema.json
+schema: msi-builder/v1
 
 product:
   name: Hello
@@ -36,8 +36,8 @@ Every default can be spelled out. Section 3.3 of the
 ## Validate and build
 
 ```shell
-go-msi validate msi.yaml
-go-msi build -o hello.msi msi.yaml
+msi-builder validate msi.yaml
+msi-builder build -o hello.msi msi.yaml
 ```
 
 `validate` checks the file against the schema and runs the configuration
@@ -53,13 +53,13 @@ Windows shows an unknown publisher for an unsigned package. Pass a key and its
 certificate chain to sign while building:
 
 ```shell
-go-msi build --pfx codesign.pfx --password-env PFX_PASSWORD \
+msi-builder build --pfx codesign.pfx --password-env PFX_PASSWORD \
   --timestamp-url http://timestamp.digicert.com -o hello.msi msi.yaml
-go-msi verify hello.msi
+msi-builder verify hello.msi
 ```
 
 [Signing](Signing) covers PEM keys, signing an existing package with
-`go-msi sign`, and the hash algorithms.
+`msi-builder sign`, and the hash algorithms.
 
 ## Install
 
@@ -76,8 +76,8 @@ msiexec /x hello.msi /qn
 
 - Add shortcuts, services, registry values, a firewall rule or the install
   wizard: see the sections of the [YAML Schema](YAML%20Schema). The
-  [windows_exporter example](https://github.com/jkroepke/go-msi/blob/main/examples/windows_exporter/msi.yaml) uses most
+  [windows_exporter example](https://github.com/jkroepke/msi-builder/blob/main/examples/windows_exporter/msi.yaml) uses most
   of them.
-- Inspect a package: [`go-msi inspect`](Command%20inspect) prints its
+- Inspect a package: [`msi-builder inspect`](Command%20inspect) prints its
   summary, streams and tables.
 - Build packages from Go code: [Go API](Go%20API).

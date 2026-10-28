@@ -4,16 +4,16 @@ Prints the completion script for fish.
 
 Load it in the current shell with:
 
-    go-msi completion fish | source
+    msi-builder completion fish | source
 
 or install it for every new shell:
 
-    go-msi completion fish > ~/.config/fish/completions/go-msi.fish
+    msi-builder completion fish > ~/.config/fish/completions/msi-builder.fish
 
 ## Usage
 
 ```text
-go-msi completion fish [flags]
+msi-builder completion fish [flags]
 ```
 
 ## Flags
@@ -25,4 +25,4 @@ go-msi completion fish [flags]
 
 ## See also
 
-- [`go-msi completion`](Command%20completion): Print a shell completion script
+- [`msi-builder completion`](Command%20completion): Print a shell completion script

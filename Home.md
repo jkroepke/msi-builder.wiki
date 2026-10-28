@@ -1,9 +1,9 @@
-go-msi builds Windows Installer (MSI) packages from a single YAML file. It is
+msi-builder builds Windows Installer (MSI) packages from a single YAML file. It is
 written in pure Go without cgo, so the same binary builds packages on Linux,
 macOS and Windows, for example in a CI job next to the rest of your release.
 
 > [!NOTE]
-> go-msi is under active development. The YAML schema is defined, the MSI
+> msi-builder is under active development. The YAML schema is defined, the MSI
 > writer and the command line tool are in progress.
 
 ## Where to start
@@ -23,7 +23,7 @@ macOS and Windows, for example in a CI job next to the rest of your release.
 
 ## Background
 
-- [MSI Specification](MSI%20Specification) describes the format go-msi writes.
+- [MSI Specification](MSI%20Specification) describes the format msi-builder writes.
 - [Windows Test Results](Windows%20Test%20Results) records what Windows
   accepted and rejected in the validation runs.
 - [Architecture](Architecture) explains how the writer is built.

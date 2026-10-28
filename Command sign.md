@@ -8,14 +8,14 @@ certificate chain and key (--cert and --key). See docs/signing.md.
 ## Usage
 
 ```text
-go-msi sign [flags] package.msi
+msi-builder sign [flags] package.msi
 ```
 
 ## Examples
 
 ```text
-  go-msi sign --pfx codesign.pfx --password-env PFX_PASSWORD hello.msi
-  go-msi sign --cert chain.pem --key key.pem --timestamp-url http://timestamp.digicert.com hello.msi
+  msi-builder sign --pfx codesign.pfx --password-env PFX_PASSWORD hello.msi
+  msi-builder sign --cert chain.pem --key key.pem --timestamp-url http://timestamp.digicert.com hello.msi
 ```
 
 ## Flags
@@ -36,4 +36,4 @@ go-msi sign [flags] package.msi
 
 ## See also
 
-- [`go-msi`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file
+- [`msi-builder`](Command%20Line): Build Windows Installer (MSI) packages from a YAML file
