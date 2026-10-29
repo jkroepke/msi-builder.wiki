@@ -4,6 +4,10 @@ and `builder.Build` validates it the same way, so every rule of the
 [YAML schema](YAML%20Schema) also applies to a config that Go code
 builds.
 
+The importable packages are `github.com/jkroepke/msi-builder/pkg/config` (the
+schema), `pkg/builder` (`Build`) and `pkg/sign` ([signing](Signing)). The
+database, compound file, cabinet and summary stream code is internal.
+
 ```go
 cfg := &config.Config{
 	Schema:  config.SchemaV1,
