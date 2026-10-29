@@ -290,4 +290,4 @@ Next to the link, list what this page cannot know about your package:
 - whether upgrades keep the feature choice (`upgrade.migrateFeatures`) and
   whether Repair, Change or Uninstall is hidden (`product.arp`).
 
-The [YAML Schema](YAML%20Schema) describes each of these settings.
+The [YAML Schema Design](YAML%20Schema%20Design) describes each of these settings.

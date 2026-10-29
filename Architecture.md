@@ -1,4 +1,4 @@
-msi-builder turns one YAML file ([`yaml-schema.md`](YAML%20Schema)) into an
+msi-builder turns one YAML file ([`yaml-schema.md`](YAML%20Schema%20Design)) into an
 `.msi` package. It only builds packages and reads them back (`inspect`, the
 self-check): it never installs or executes one. Only its tests do: the
 Windows tests without `-short` (elevated). Everything is pure Go with no cgo

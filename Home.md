@@ -21,8 +21,9 @@ of your release.
 
 ## Reference
 
-- [YAML Schema](YAML%20Schema) describes every section, default and
-  validation rule of the configuration file.
+- [YAML Schema](YAML%20Schema) shows the configuration file with a recipe
+  for each common task: services, shortcuts, `PATH`, firewall rules, the
+  setup wizard and more.
 - [Command Line](Command%20Line) lists every command and flag.
 - [Signing](Signing) covers Authenticode signatures with PFX or PEM keys.
 - [Go API](Go%20API) builds packages from Go code without a YAML file.
@@ -32,4 +33,6 @@ of your release.
 - [MSI Specification](MSI%20Specification) describes the format msi-builder writes.
 - [Windows Test Results](Windows%20Test%20Results) records what Windows
   accepted and rejected in the validation runs.
+- [YAML Schema Design](YAML%20Schema%20Design) describes every key, default
+  and validation rule, and the Windows test results behind them.
 - [Architecture](Architecture) explains how the writer is built.

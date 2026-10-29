@@ -26,4 +26,5 @@
 
 - [MSI Specification](MSI%20Specification)
 - [Windows Test Results](Windows%20Test%20Results)
+- [YAML Schema Design](YAML%20Schema%20Design)
 - [Architecture](Architecture)
