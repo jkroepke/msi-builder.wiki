@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Getting Started](Getting%20Started)
 - [Installation](Installation)
+- [End User Guide](End%20User%20Guide)
 
 **Configure and build**
 
