@@ -78,6 +78,9 @@ msiexec /x hello.msi /qn
   wizard: see the recipes of the [YAML Schema](YAML%20Schema). The
   [windows_exporter example](https://github.com/jkroepke/msi-builder/blob/main/examples/windows_exporter/msi.yaml) uses most
   of them.
+- Coming from WiX: [`msi-builder convert`](Command%20convert) turns
+  a `.wxs` file into a first `msi.yaml` and marks what it could not convert
+  with `# TODO` comments.
 - Inspect a package: [`msi-builder inspect`](Command%20inspect) prints its
   summary, streams and tables.
 - Build packages from Go code: [Go API](Go%20API).

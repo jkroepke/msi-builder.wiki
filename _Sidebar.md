@@ -18,6 +18,7 @@
 - [build](Command%20build)
 - [validate](Command%20validate)
 - [inspect](Command%20inspect)
+- [convert](Command%20convert)
 - [sign](Command%20sign)
 - [verify](Command%20verify)
 - [completion](Command%20completion)
