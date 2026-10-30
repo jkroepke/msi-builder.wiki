@@ -595,6 +595,7 @@ error names the line or the key, such as `components[0].files[1].source`.
   package.
 - [End User Guide](End%20User%20Guide) is for the people who install
   your package.
+- [Migrating from WiX](Migrating%20from%20WiX) ports a `.wxs` file.
 - [YAML Schema Design](YAML%20Schema%20Design) has every key, every default,
   the generated tables and the Windows test results behind each rule.
 - The [examples](https://github.com/jkroepke/msi-builder/tree/main/examples) folder holds complete files, such as a

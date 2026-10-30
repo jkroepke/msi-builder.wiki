@@ -4,6 +4,7 @@
 - [Getting Started](Getting%20Started)
 - [Installation](Installation)
 - [End User Guide](End%20User%20Guide)
+- [Migrating from WiX](Migrating%20from%20WiX)
 
 **Configure and build**
 
