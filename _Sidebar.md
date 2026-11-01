@@ -17,6 +17,7 @@
 - [Overview](Command%20Line)
 - [build](Command%20build)
 - [validate](Command%20validate)
+- [render](Command%20render)
 - [inspect](Command%20inspect)
 - [convert](Command%20convert)
 - [sign](Command%20sign)

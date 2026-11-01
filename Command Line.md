@@ -23,6 +23,7 @@ msi-builder [command]
 - [`msi-builder completion`](Command%20completion): Print a shell completion script
 - [`msi-builder convert`](Command%20convert): Convert a WiX source file to a YAML file
 - [`msi-builder inspect`](Command%20inspect): Print the tables, streams and summary of a package
+- [`msi-builder render`](Command%20render): Print the YAML that a file renders to
 - [`msi-builder sign`](Command%20sign): Add an Authenticode signature to a package
 - [`msi-builder validate`](Command%20validate): Check a YAML file without building a package
 - [`msi-builder verify`](Command%20verify): Check the Authenticode signature of a package
